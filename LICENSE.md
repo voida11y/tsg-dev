@@ -1,4 +1,4 @@
-# tidebound-multi
+# tsg
 Required Notice: Copyright 2026 voida11y https://github.com/voida11y
 
 # PolyForm Noncommercial License 1.0.0
